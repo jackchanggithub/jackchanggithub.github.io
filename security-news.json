@@ -1,92 +1,92 @@
 [
   {
-    "id": "news-261115-01",
-    "title": "【高】SilentAir駭客鎖定台灣電信用戶，攔截通話與簡訊",
-    "desc": "SilentAir駭客組織入侵亞洲電信業者，並明確鎖定台灣用戶，企圖攔截通話與簡訊。這對企業而言，不僅員工個人通訊面臨風險，更可能導致敏感商業資訊、OTP驗證碼等關鍵資料遭竊，影響企業的營運安全與客戶信任，EMS產業需警惕供應鏈通訊安全。建議企業應審視員工通訊安全政策，並評估多因子驗證的可靠性。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13484",
+    "id": "news-261122-01",
+    "title": "【高】vCenter 零時差漏洞自 9 月遭實際利用，Broadcom 發布緊急更新",
+    "desc": "VMware vCenter零時差漏洞已遭特定駭客組織利用，對企業虛擬化基礎設施構成極高風險。應立即檢視並部署更新，避免系統遭全面控制，影響核心營運與資料安全。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13523",
     "tags": [
-      "APT",
-      "電信",
-      "台灣"
+      "零時差漏洞",
+      "vCenter",
+      "VMware"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-15",
-    "expireAt": "2026-11-22",
+    "updatedAt": "2026-11-22",
+    "expireAt": "2026-11-29",
     "pin": true
   },
   {
-    "id": "news-261115-02",
-    "title": "【高】數發部示警AI網攻已十餘企業受害，個資外洩須72小時內通報",
-    "desc": "台灣數發部發布警告，AI代理工具已發動網攻並導致十餘家企業受駭。此事件凸顯AI攻擊的嚴重性與速度，企業需強化防禦機制。同時，個資外洩必須在72小時內通知當事人的新規定，對企業的資安應變與法規遵循帶來重大挑戰，EMS產業應立即檢視個資保護與通報流程，並加強AI攻擊的偵測與防禦能力。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13486",
+    "id": "news-261122-02",
+    "title": "【高】華碩「Control Center Express」三漏洞！駭客可利用硬編碼金鑰偽造權杖取得管理員權限",
+    "desc": "華碩Control Center Express存在CVSS滿分漏洞，攻擊者可偽造權杖奪取管理員權限。使用該產品的企業，特別是EMS廠，應立即清查並執行修補，防範系統遭全面淪陷。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13522",
     "tags": [
-      "台灣法規",
-      "個資外洩",
-      "AI資安"
+      "華碩",
+      "硬編碼金鑰",
+      "管理員權限"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-15",
-    "expireAt": "2026-11-22",
+    "updatedAt": "2026-11-22",
+    "expireAt": "2026-11-29",
     "pin": true
   },
   {
-    "id": "news-261115-03",
-    "title": "【高】SonicWall SSL VPN 爆MFA繞過漏洞，美CISA列為已知遭利用",
-    "desc": "SonicWall SSL VPN 驚爆存在多因素驗證（MFA）繞過漏洞，且已被美國CISA列入已知遭利用漏洞清單，顯示此漏洞具備高度風險與現實威脅。對於依賴SSL VPN提供遠端存取與分公司連線的企業（特別是EMS產業）而言，此為立即性的重大風險，需迅速修補或採取緩解措施，以防未經授權的存取，確保遠端工作與供應鏈連接的安全。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13475",
+    "id": "news-261122-03",
+    "title": "【高】F5 修補「NGINX2Root」五個重大漏洞，同日示警 BIG-IP 六個重大漏洞",
+    "desc": "NGINX與F5 BIG-IP等多項關鍵基礎設施驚現重大漏洞，可導致遠端程式碼執行及權限提升。企業應儘速評估其使用狀況並部署緊急修補程式，以確保網路邊界與應用服務安全。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13524",
     "tags": [
-      "漏洞",
-      "VPN",
-      "MFA繞過"
+      "F5",
+      "NGINX",
+      "BIG-IP"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-15",
-    "expireAt": "2026-11-22",
+    "updatedAt": "2026-11-22",
+    "expireAt": "2026-11-29",
     "pin": true
   },
   {
-    "id": "news-261115-04",
-    "title": "【中】日本Iris Plaza購物網遭駭，770萬人個資恐外洩",
-    "desc": "日本家用品大廠 Iris Ohyama 旗下購物網站的外部雲端遭未授權存取，導致多達770萬筆個人資料可能外洩。此事件凸顯雲端服務供應商（CSP）的資安管理、第三方風險以及個資加密的重要性。EMS企業若使用雲端服務或有跨國業務，應立即檢視雲端部署的安全性與供應商的資安措施，確保敏感資料得到妥善保護，避免類似事件發生。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13477",
+    "id": "news-261122-04",
+    "title": "【高】PHP2Shell 修補後底層問題仍在！「phpAfterShell」揭 session 檔寫入缺陷 已釋出的 PHP2Shell 修補，限制了上傳進度記錄期間可載入的類別，擋下先前的攻擊程式，卻沒有改變底層的檔......",
+    "desc": "PHP2Shell底層Session檔寫入缺陷被揭露，即使修補後仍可能被利用進行命令注入。廣泛使用PHP的企業應深入檢視其應用程式安全性，防止攻擊者藉此取得系統控制權。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13525",
     "tags": [
-      "個資外洩",
-      "雲端安全",
-      "日本"
+      "PHP",
+      "PHP2Shell",
+      "phpAfterShell"
     ],
-    "level": "medium",
+    "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-15",
-    "expireAt": "2026-11-22",
-    "pin": false
+    "updatedAt": "2026-11-22",
+    "expireAt": "2026-11-29",
+    "pin": true
   },
   {
-    "id": "news-261115-05",
-    "title": "【中】OpenAI推出GPT-6 Cyber資安模型，展現AI在漏洞挖掘的潛力",
-    "desc": "OpenAI發布其資安研究模型GPT-6 Cyber，並成功找出Firefox瀏覽器中81個高風險漏洞。這顯示AI在自動化漏洞發現與修補方面具備巨大潛力。企業應關注AI在資安領域的攻防演進，考慮導入AI輔助工具提升防禦能力，同時警惕駭客利用AI加速攻擊的趨勢，特別是應用在EMS產業的特殊軟體與系統，應密切追蹤其弱點。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13482",
+    "id": "news-261122-05",
+    "title": "【高】資通安全責任等級分級辦法應辦事項-資安專職人力及證照",
+    "desc": "數位發展部公告資通安全責任等級辦法中，明確規定資安專職人力及證照要求。企業，尤其是受規範單位及EMS供應鏈，必須審視自身人力配置，確保符合法規要求，提升整體資安韌性。",
+    "url": "https://moda.gov.tw/ACS/laws/faq/03/636",
     "tags": [
-      "AI資安",
-      "漏洞發現",
-      "GPT"
+      "資安法規",
+      "資安人力",
+      "資安證照"
     ],
-    "level": "medium",
+    "level": "high",
     "matchDomains": [
-      "informationsecurity.com.tw"
+      "moda.gov.tw"
     ],
-    "updatedAt": "2026-11-15",
-    "expireAt": "2026-11-22",
-    "pin": false
+    "updatedAt": "2026-11-22",
+    "expireAt": "2026-11-29",
+    "pin": true
   }
 ]
