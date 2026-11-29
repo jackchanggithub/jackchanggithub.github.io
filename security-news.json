@@ -1,92 +1,92 @@
 [
   {
-    "id": "news-261122-01",
-    "title": "【高】vCenter 零時差漏洞自 9 月遭實際利用，Broadcom 發布緊急更新",
-    "desc": "VMware vCenter零時差漏洞已遭特定駭客組織利用，對企業虛擬化基礎設施構成極高風險。應立即檢視並部署更新，避免系統遭全面控制，影響核心營運與資料安全。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13523",
+    "id": "news-261129-01",
+    "title": "【高】美CISA 新增 10 個遭利用漏洞，Juniper、Danfoss、Mitel 入列",
+    "desc": "美國CISA將Juniper、Danfoss、Mitel等多個廠商的10個已知漏洞列入被利用清單，企業應立即盤點內部網路、OT與通訊系統是否使用受影響產品，並優先修補。此類漏洞恐導致遠端程式碼執行或敏感資訊外洩，對企業營運帶來嚴重衝擊，EMS產業更需警惕對OT設備的影響。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13561",
     "tags": [
-      "零時差漏洞",
-      "vCenter",
-      "VMware"
+      "CISA",
+      "已知漏洞利用",
+      "多廠商漏洞"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-22",
-    "expireAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "expireAt": "2026-12-06",
     "pin": true
   },
   {
-    "id": "news-261122-02",
-    "title": "【高】華碩「Control Center Express」三漏洞！駭客可利用硬編碼金鑰偽造權杖取得管理員權限",
-    "desc": "華碩Control Center Express存在CVSS滿分漏洞，攻擊者可偽造權杖奪取管理員權限。使用該產品的企業，特別是EMS廠，應立即清查並執行修補，防範系統遭全面淪陷。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13522",
+    "id": "news-261129-02",
+    "title": "【高】Palo Alto Networks 漏洞 Fragnesia 遭利用，入侵 PAN-OS 管理介面",
+    "desc": "Palo Alto Networks 證實其防火牆管理介面存在 Fragnesia 漏洞，已遭駭客利用 PHP2Shell 進行入侵。企業應立即檢查並修補所有 PAN-OS 設備，因管理介面被攻陷將使整個網路安全防線瓦解，造成極高風險的資料外洩與系統控制權喪失，對EMS產業的營運連續性是嚴重威脅。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13556",
     "tags": [
-      "華碩",
-      "硬編碼金鑰",
-      "管理員權限"
+      "Palo Alto Networks",
+      "防火牆漏洞",
+      "已知漏洞利用"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-22",
-    "expireAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "expireAt": "2026-12-06",
     "pin": true
   },
   {
-    "id": "news-261122-03",
-    "title": "【高】F5 修補「NGINX2Root」五個重大漏洞，同日示警 BIG-IP 六個重大漏洞",
-    "desc": "NGINX與F5 BIG-IP等多項關鍵基礎設施驚現重大漏洞，可導致遠端程式碼執行及權限提升。企業應儘速評估其使用狀況並部署緊急修補程式，以確保網路邊界與應用服務安全。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13524",
+    "id": "news-261129-03",
+    "title": "【高】Cyfirma 警告 AI 代理威脅，台灣關鍵產業列駭客目標",
+    "desc": "資安公司Cyfirma預測，AI代理將在2027年自動執行橫向移動攻擊，並特別指出台灣的能源、海運與食品業為駭客目標。這對企業CISO是重要警訊，需加強預先防禦策略，並評估AI驅動攻擊的潛在衝擊。EMS產業雖未直接點名，但作為供應鏈一環，應提高警覺並檢視自身防禦能力。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13560",
     "tags": [
-      "F5",
-      "NGINX",
-      "BIG-IP"
+      "AI攻擊",
+      "未來威脅",
+      "台灣威脅"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-22",
-    "expireAt": "2026-11-29",
-    "pin": true
+    "updatedAt": "2026-11-29",
+    "expireAt": "2026-12-06",
+    "pin": false
   },
   {
-    "id": "news-261122-04",
-    "title": "【高】PHP2Shell 修補後底層問題仍在！「phpAfterShell」揭 session 檔寫入缺陷 已釋出的 PHP2Shell 修補，限制了上傳進度記錄期間可載入的類別，擋下先前的攻擊程式，卻沒有改變底層的檔......",
-    "desc": "PHP2Shell底層Session檔寫入缺陷被揭露，即使修補後仍可能被利用進行命令注入。廣泛使用PHP的企業應深入檢視其應用程式安全性，防止攻擊者藉此取得系統控制權。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13525",
+    "id": "news-261129-04",
+    "title": "【高】微軟警告 ARTEX AI 攻擊平台遭 APT 組織濫用",
+    "desc": "微軟發出警告，指稱「ARTEX」這個AI攻擊平台已被鹽颱風等六個駭客組織濫用。這顯示駭客正將AI技術整合至攻擊工具鏈，使攻擊更具效率與隱蔽性。企業CISO需認知到，傳統防禦手段恐難以應對AI自動化攻擊，應加速部署AI輔助防禦，並加強對異常行為的偵測，以保護核心資產。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13558",
     "tags": [
-      "PHP",
-      "PHP2Shell",
-      "phpAfterShell"
+      "AI攻擊平台",
+      "APT",
+      "駭客工具"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-22",
-    "expireAt": "2026-11-29",
-    "pin": true
+    "updatedAt": "2026-11-29",
+    "expireAt": "2026-12-06",
+    "pin": false
   },
   {
-    "id": "news-261122-05",
-    "title": "【高】資通安全責任等級分級辦法應辦事項-資安專職人力及證照",
-    "desc": "數位發展部公告資通安全責任等級辦法中，明確規定資安專職人力及證照要求。企業，尤其是受規範單位及EMS供應鏈，必須審視自身人力配置，確保符合法規要求，提升整體資安韌性。",
-    "url": "https://moda.gov.tw/ACS/laws/faq/03/636",
+    "id": "news-261129-05",
+    "title": "【高】憑證竊取成主流漏洞利用，AI 服務金鑰面臨新風險",
+    "desc": "報告指出，憑證竊取已成為漏洞實際利用的主流手法，而AI服務金鑰正成為新的攻擊目標。企業應立即強化身份驗證機制、實施零信任原則，並特別關注AI應用相關的服務金鑰管理與保護。EMS產業若大量採用AI，需加倍警惕，避免關鍵AI系統因憑證外洩導致生產中斷或機敏資料暴露。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13554",
     "tags": [
-      "資安法規",
-      "資安人力",
-      "資安證照"
+      "憑證竊取",
+      "AI安全",
+      "攻擊趨勢"
     ],
     "level": "high",
     "matchDomains": [
-      "moda.gov.tw"
+      "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-22",
-    "expireAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "expireAt": "2026-12-06",
     "pin": true
   }
 ]
