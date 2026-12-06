@@ -1,92 +1,92 @@
 [
   {
-    "id": "news-261129-01",
-    "title": "【高】美CISA 新增 10 個遭利用漏洞，Juniper、Danfoss、Mitel 入列",
-    "desc": "美國CISA將Juniper、Danfoss、Mitel等多個廠商的10個已知漏洞列入被利用清單，企業應立即盤點內部網路、OT與通訊系統是否使用受影響產品，並優先修補。此類漏洞恐導致遠端程式碼執行或敏感資訊外洩，對企業營運帶來嚴重衝擊，EMS產業更需警惕對OT設備的影響。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13561",
+    "id": "news-261206-01",
+    "title": "【高/資訊】React2Keys 攻擊行動利用 React2Shell 漏洞竊取逾 5 萬筆憑證",
+    "desc": "React2Keys 攻擊利用高風險漏洞 React2Shell 無須帳號密碼即可入侵伺服器，波及大量受害者並竊取憑證。企業應全面清查相關應用程式與伺服器資產，並儘速套用修補程式，以防範未授權存取與憑證外洩危機。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13592",
     "tags": [
-      "CISA",
-      "已知漏洞利用",
-      "多廠商漏洞"
+      "漏洞修補",
+      "憑證外洩",
+      "伺服器安全"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-29",
-    "expireAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "expireAt": "2026-12-13",
     "pin": true
   },
   {
-    "id": "news-261129-02",
-    "title": "【高】Palo Alto Networks 漏洞 Fragnesia 遭利用，入侵 PAN-OS 管理介面",
-    "desc": "Palo Alto Networks 證實其防火牆管理介面存在 Fragnesia 漏洞，已遭駭客利用 PHP2Shell 進行入侵。企業應立即檢查並修補所有 PAN-OS 設備，因管理介面被攻陷將使整個網路安全防線瓦解，造成極高風險的資料外洩與系統控制權喪失，對EMS產業的營運連續性是嚴重威脅。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13556",
-    "tags": [
-      "Palo Alto Networks",
-      "防火牆漏洞",
-      "已知漏洞利用"
-    ],
-    "level": "high",
-    "matchDomains": [
-      "informationsecurity.com.tw"
-    ],
-    "updatedAt": "2026-11-29",
-    "expireAt": "2026-12-06",
-    "pin": true
-  },
-  {
-    "id": "news-261129-03",
-    "title": "【高】Cyfirma 警告 AI 代理威脅，台灣關鍵產業列駭客目標",
-    "desc": "資安公司Cyfirma預測，AI代理將在2027年自動執行橫向移動攻擊，並特別指出台灣的能源、海運與食品業為駭客目標。這對企業CISO是重要警訊，需加強預先防禦策略，並評估AI驅動攻擊的潛在衝擊。EMS產業雖未直接點名，但作為供應鏈一環，應提高警覺並檢視自身防禦能力。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13560",
+    "id": "news-261206-02",
+    "title": "【高/資訊】AI 工具加速掃描與漏洞利用，資安院籲企業縮減對外攻擊面",
+    "desc": "攻擊者正利用 AI 工具大幅加速弱點掃描與漏洞利用效率。資安院呼籲企業必須主動縮減對外攻擊面，並加快修補已知漏洞的頻率，以應對自動化且高頻率的 AI 攻擊威脅，避免核心系統遭到快速突破。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13588",
     "tags": [
       "AI攻擊",
-      "未來威脅",
-      "台灣威脅"
+      "漏洞修補",
+      "攻擊面管理"
     ],
     "level": "high",
     "matchDomains": [
       "informationsecurity.com.tw"
     ],
-    "updatedAt": "2026-11-29",
-    "expireAt": "2026-12-06",
-    "pin": false
-  },
-  {
-    "id": "news-261129-04",
-    "title": "【高】微軟警告 ARTEX AI 攻擊平台遭 APT 組織濫用",
-    "desc": "微軟發出警告，指稱「ARTEX」這個AI攻擊平台已被鹽颱風等六個駭客組織濫用。這顯示駭客正將AI技術整合至攻擊工具鏈，使攻擊更具效率與隱蔽性。企業CISO需認知到，傳統防禦手段恐難以應對AI自動化攻擊，應加速部署AI輔助防禦，並加強對異常行為的偵測，以保護核心資產。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13558",
-    "tags": [
-      "AI攻擊平台",
-      "APT",
-      "駭客工具"
-    ],
-    "level": "high",
-    "matchDomains": [
-      "informationsecurity.com.tw"
-    ],
-    "updatedAt": "2026-11-29",
-    "expireAt": "2026-12-06",
-    "pin": false
-  },
-  {
-    "id": "news-261129-05",
-    "title": "【高】憑證竊取成主流漏洞利用，AI 服務金鑰面臨新風險",
-    "desc": "報告指出，憑證竊取已成為漏洞實際利用的主流手法，而AI服務金鑰正成為新的攻擊目標。企業應立即強化身份驗證機制、實施零信任原則，並特別關注AI應用相關的服務金鑰管理與保護。EMS產業若大量採用AI，需加倍警惕，避免關鍵AI系統因憑證外洩導致生產中斷或機敏資料暴露。",
-    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13554",
-    "tags": [
-      "憑證竊取",
-      "AI安全",
-      "攻擊趨勢"
-    ],
-    "level": "high",
-    "matchDomains": [
-      "informationsecurity.com.tw"
-    ],
-    "updatedAt": "2026-11-29",
-    "expireAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "expireAt": "2026-12-13",
     "pin": true
+  },
+  {
+    "id": "news-261206-03",
+    "title": "【高/資訊】Google 與 Anthropic 找出潛伏 18 年 EDK II 漏洞可繞過 Secure Boot",
+    "desc": "AI 協助找出潛伏長達 18 年的 EDK II 漏洞，該漏洞可能導致開機安全機制 Secure Boot 被繞過。企業應密切關注韌體更新狀態，並儘速評估供應鏈硬體與主機板韌體修補策略，確保底層開機安全。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13586",
+    "tags": [
+      "韌體安全",
+      "Secure Boot",
+      "漏洞修補"
+    ],
+    "level": "high",
+    "matchDomains": [
+      "informationsecurity.com.tw"
+    ],
+    "updatedAt": "2026-12-06",
+    "expireAt": "2026-12-13",
+    "pin": true
+  },
+  {
+    "id": "news-261206-04",
+    "title": "【中/資訊】8家科技巨頭聯合呼籲！美 NSA 發布加速邁向後量子密碼指引",
+    "desc": "包含微軟、Google、亞馬遜等八家科技巨頭聯合呼籲，配合美國 NSA 發布之後量子密碼指引立即採取行動。EMS 產業與高度依賴加密機制的企業應提早評估長期密碼學升級藍圖，以因應未來後量子時代的資安挑戰。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13591",
+    "tags": [
+      "後量子密碼",
+      "密碼學",
+      "政策指引"
+    ],
+    "level": "medium",
+    "matchDomains": [
+      "informationsecurity.com.tw"
+    ],
+    "updatedAt": "2026-12-06",
+    "expireAt": "2026-12-13",
+    "pin": false
+  },
+  {
+    "id": "news-261206-05",
+    "title": "【中/資訊】AI攻擊框架兩個月增44%，微軟建議防守端採取自動化圍堵",
+    "desc": "微軟指出 AI 攻擊框架在短時間內大幅成長，攻擊者利用 AI 縮短弱點發現與利用週期。企業資安防守端應導入自動化圍堵機制與預先授權策略，提升應變速度，以對抗具備高度自動化特性的新型態資安威脅。",
+    "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13583",
+    "tags": [
+      "AI防禦",
+      "自動化資安",
+      "威脅情資"
+    ],
+    "level": "medium",
+    "matchDomains": [
+      "informationsecurity.com.tw"
+    ],
+    "updatedAt": "2026-12-06",
+    "expireAt": "2026-12-13",
+    "pin": false
   }
 ]
